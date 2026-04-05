@@ -1,0 +1,1 @@
+export const BROADCAST_FINISH_PROGRESS = 99.97
